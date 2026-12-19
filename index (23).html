@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسار للتشطيبات والديكور | حوّل أفكارك إلى واقع أجمل</title>
+<meta name="description" content="مسار للتشطيبات والديكور: تشطيب شقق وفلل على المفتاح، تصميم داخلي وديكور 3D، مقايسات شفافة وإشراف هندسي مباشر وتسليم في الموعد.">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:title" content="مسار للتشطيبات والديكور">
+<meta property="og:description" content="حوّل أفكارك إلى واقع أجمل — تشطيب على المفتاح بإشراف هندسي مباشر.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./logo.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b0b0d'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23d4af37' font-family='Cairo,sans-serif' font-weight='800'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --ink:#0b0b0d; --ink2:#141418; --panel:#101014;
+  --gold:#d4af37; --gold2:#f3d27a; --gold3:#9a7b1c;
+  --steel:#b9bcc4; --text:#ececf0; --muted:#a8abb5;
+  --line:rgba(212,175,55,.24); --line2:rgba(255,255,255,.08);
+  --wa:#25d366;
+  --hf:"Cairo","Tajawal",system-ui,sans-serif;
+  --bf:"Tajawal","Cairo",system-ui,sans-serif;
+  --goldgrad:linear-gradient(135deg,#f3d27a 0%,#d4af37 55%,#b08d22 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:var(--bf);font-size:17px;line-height:1.85;color:var(--text);background:linear-gradient(180deg,#0b0b0d 0%,#141418 100%);min-height:100vh;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:2px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:96px 0;position:relative}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ic{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* headings */
+h1,h2,h3,h4{font-family:var(--hf);line-height:1.4}
+.sec-head{margin-bottom:52px;max-width:720px}
+.sec-head h2{font-size:clamp(1.65rem,3.4vw,2.5rem);font-weight:800}
+.dim{position:relative;height:1px;background:var(--line);margin:16px 0 18px;max-width:260px}
+.dim::before,.dim::after{content:"";position:absolute;top:-6px;width:1px;height:13px;background:var(--gold)}
+.dim::before{right:0}.dim::after{left:0}
+.lead{color:var(--muted);font-size:1.05rem;max-width:62ch}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 26px;border-radius:4px;font-family:var(--hf);font-weight:700;font-size:1rem;line-height:1.3;cursor:pointer;border:1px solid transparent;transition:filter .2s,background .2s,border-color .2s,transform .2s}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:var(--goldgrad);color:#1a1405}
+.btn-gold:hover{filter:brightness(1.08)}
+.btn-ghost{border-color:var(--line);color:var(--gold2);background:rgba(212,175,55,.04)}
+.btn-ghost:hover{background:rgba(212,175,55,.12);border-color:var(--gold)}
+.btn-sm{padding:9px 18px;font-size:.92rem}
+.btn-block{width:100%}
+
+/* corner registration marks */
+.tick{position:relative}
+.tick::before,.tick::after{content:"";position:absolute;width:16px;height:16px;border:solid var(--gold);pointer-events:none}
+.tick::before{top:-1px;right:-1px;border-width:2px 2px 0 0}
+.tick::after{bottom:-1px;left:-1px;border-width:0 0 2px 2px}
+
+/* header */
+.site-header{position:fixed;top:0;inset-inline:0;z-index:60;padding:14px 0;transition:padding .3s}
+.site-header::before{content:"";position:absolute;inset:0;background:rgba(11,11,13,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);opacity:0;transition:opacity .3s}
+.site-header.scrolled{padding:8px 0}
+.site-header.scrolled::before{opacity:1}
+.bar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{position:relative;width:92px;height:56px;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#0d0d10;display:grid;place-items:center;flex:none}
+.brand-mark img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.55);transform-origin:50% 44%}
+.brand-mark b{display:none;font:800 1.7rem var(--hf);color:var(--gold2)}
+.brand-mark.nologo img{display:none}
+.brand-mark.nologo b{display:block}
+.brand-text strong{display:block;font:900 1.35rem/1.1 var(--hf);background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand-text small{display:block;font-size:.8rem;color:var(--steel);line-height:1.4}
+.nav{position:fixed;top:0;right:0;height:100vh;height:100dvh;width:min(320px,84vw);background:#0e0e11;border-left:1px solid var(--line);padding:92px 28px 28px;display:flex;flex-direction:column;gap:4px;transform:translateX(100%);visibility:hidden;transition:transform .35s ease,visibility .35s;z-index:70}
+.nav.open{transform:none;visibility:visible}
+.nav a{padding:12px 4px;font-family:var(--hf);font-weight:600;border-bottom:1px solid var(--line2);color:var(--steel);transition:color .2s}
+.nav a:hover,.nav a.active{color:var(--gold2)}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;z-index:65}
+.scrim.show{opacity:1;visibility:visible}
+.burger{position:relative;z-index:80;width:46px;height:46px;border:1px solid var(--line);background:rgba(11,11,13,.6);border-radius:4px;cursor:pointer;display:grid;place-items:center}
+.burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--gold2);transition:transform .3s,background .3s}
+.burger span{position:relative}
+.burger span::before{position:absolute;top:-6px}
+.burger span::after{position:absolute;top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.head-cta{display:none}
+@media(min-width:980px){
+  .burger,.scrim{display:none}
+  .nav{position:static;height:auto;width:auto;background:none;border:0;padding:0;flex-direction:row;gap:22px;transform:none;visibility:visible}
+  .nav a{border:0;padding:6px 0;font-size:.98rem;position:relative}
+  .nav a::after{content:"";position:absolute;bottom:0;right:0;width:0;height:2px;background:var(--gold);transition:width .25s}
+  .nav a:hover::after,.nav a.active::after{width:100%}
+  .head-cta{display:inline-flex}
+}
+@media(max-width:560px){.brand-text small{display:none}.brand-mark{width:80px;height:50px}}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;padding:130px 0 56px;display:flex;align-items:center;overflow:hidden;background:
+  radial-gradient(900px 520px at 12% 30%,rgba(212,175,55,.13),transparent 62%),
+  radial-gradient(700px 480px at 92% 80%,rgba(185,188,196,.07),transparent 60%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(212,175,55,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(212,175,55,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%)}
+.hero-path{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-path path{fill:none;stroke-linecap:round}
+.hero-path .p1{stroke:url(#gg);stroke-width:2.2;stroke-dasharray:2200;stroke-dashoffset:2200;animation:draw 3s .3s ease forwards}
+.hero-path .p2{stroke:rgba(185,188,196,.35);stroke-width:1;stroke-dasharray:2200;stroke-dashoffset:2200;animation:draw 3.4s .5s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(2rem,4.8vw,3.5rem);font-weight:900;line-height:1.35;margin-bottom:22px}
+.slogan{display:flex;align-items:center;gap:14px;margin-bottom:22px;font:700 clamp(1.15rem,2.4vw,1.65rem)/1.5 var(--hf)}
+.slogan span{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.slogan::before{content:"";width:46px;height:1px;background:var(--gold);flex:none}
+.hero p.lead{margin-bottom:34px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.logo-plate{padding:9px;border:1px solid var(--line);background:rgba(255,255,255,.02);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 70px rgba(212,175,55,.1)}
+.logo-plate img{width:100%;height:auto;border-radius:2px}
+.values{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.values li{display:flex;align-items:center;gap:12px;padding:20px 16px;font:700 1rem var(--hf);color:var(--steel)}
+.values li+li{border-inline-start:1px solid var(--line2)}
+.values .ic{width:30px;height:30px;color:var(--gold)}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .values{grid-template-columns:repeat(2,1fr)}
+  .values li:nth-child(3){border-inline-start:0}
+  .values li:nth-child(n+3){border-top:1px solid var(--line2)}
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.trust{display:grid;gap:0;border:1px solid var(--line)}
+.trust li{display:flex;gap:16px;padding:22px 24px;background:rgba(255,255,255,.02)}
+.trust li+li{border-top:1px solid var(--line)}
+.trust .ic{width:28px;height:28px;color:var(--gold);margin-top:3px}
+.trust h3{font-size:1.08rem;font-weight:700;margin-bottom:2px}
+.trust p{color:var(--muted);font-size:.97rem;line-height:1.7}
+.about-copy p+p{margin-top:14px}
+.about-copy .lead{max-width:none}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:36px}}
+
+/* board */
+.board{background:linear-gradient(180deg,rgba(212,175,55,.04),transparent)}
+.board-grid{display:grid;grid-template-columns:1fr;gap:22px;max-width:520px;margin-inline:auto}
+.member{padding:38px 26px 28px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid var(--line);display:flex;flex-direction:column;align-items:center}
+.mono{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;margin-bottom:18px;font:800 2rem var(--hf);color:var(--gold2);border:1px solid var(--gold);background:radial-gradient(circle at 30% 25%,rgba(243,210,122,.25),rgba(11,11,13,.9));box-shadow:0 0 0 6px rgba(212,175,55,.08)}
+.member h3{font-size:1.25rem;font-weight:800;margin-bottom:10px}
+.role{display:inline-block;padding:5px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(212,175,55,.08);color:var(--gold2);font:600 .88rem/1.6 var(--hf);margin-bottom:16px}
+.member .num{direction:ltr;unicode-bidi:isolate;color:var(--steel);font:600 1.02rem var(--hf);letter-spacing:.04em;margin-bottom:22px}
+.member .row{display:flex;gap:10px;width:100%;margin-top:auto}
+.member .row .btn{flex:1;padding:11px 10px;font-size:.95rem}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line)}
+.svc{padding:36px 34px;display:flex;gap:20px;transition:background .25s}
+.svc:hover{background:rgba(212,175,55,.05)}
+.svc:nth-child(odd){border-inline-end:1px solid var(--line)}
+.svc:nth-child(n+3){border-top:1px solid var(--line)}
+.svc .ic{width:40px;height:40px;color:var(--gold);margin-top:4px}
+.svc h3{font-size:1.2rem;font-weight:800;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:.98rem;line-height:1.75}
+@media(max-width:760px){.svc-grid{grid-template-columns:1fr}.svc:nth-child(odd){border-inline-end:0}.svc+.svc{border-top:1px solid var(--line)}}
+
+/* packages */
+.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
+.pk{position:relative;padding:36px 30px 30px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));display:flex;flex-direction:column}
+.pk.hot{border-color:var(--gold);background:linear-gradient(180deg,rgba(212,175,55,.11),rgba(212,175,55,.02));box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.pk .flag{position:absolute;top:-14px;right:28px;padding:3px 16px;background:var(--goldgrad);color:#1a1405;border-radius:3px;font:800 .85rem var(--hf)}
+.pk h3{font-size:1.4rem;font-weight:800}
+.pk .sub{color:var(--gold2);font:600 .95rem var(--hf);margin-bottom:20px}
+.pk ul{display:grid;gap:11px;margin-bottom:28px}
+.pk li{display:flex;gap:10px;font-size:.98rem;line-height:1.7;color:var(--text)}
+.pk li .ic{width:20px;height:20px;color:var(--gold);margin-top:4px}
+.pk .btn{margin-top:auto}
+@media(max-width:980px){.pk-grid{grid-template-columns:1fr;max-width:480px;margin-inline:auto}}
+
+/* showcase */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.tab{padding:9px 22px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--steel);font:700 .98rem var(--hf);cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--gold);color:var(--gold2)}
+.tab[aria-selected="true"]{background:var(--goldgrad);color:#1a1405;border-color:transparent}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.work{border:1px solid var(--line);background:var(--panel);overflow:hidden;animation:pop .45s ease both}
+.work[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.art{aspect-ratio:16/9;background:#0d0d10;border-bottom:1px solid var(--line);overflow:hidden}
+.art img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work:hover .art img{transform:scale(1.04)}
+.work figcaption{padding:16px 18px 18px}
+.work h3{font-size:1.02rem;font-weight:700;line-height:1.55}
+.work small{display:block;margin-top:4px;color:var(--muted);font-size:.88rem}
+.note{margin-top:26px;color:var(--muted);font-size:.9rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);counter-reset:s}
+.steps li{padding:30px 28px;position:relative}
+.steps li:nth-child(n+4){border-top:1px solid var(--line)}
+.steps li:not(:nth-child(3n)){border-inline-end:1px solid var(--line)}
+.steps .n{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);font:800 1.05rem var(--hf);margin-bottom:14px}
+.steps h3{font-size:1.1rem;font-weight:800;margin-bottom:4px}
+.steps p{color:var(--muted);font-size:.96rem;line-height:1.75}
+.stats{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.stat{padding:30px 24px;text-align:center;border:1px solid var(--line);background:rgba(212,175,55,.04)}
+.stat b{display:block;font:900 clamp(2.2rem,5vw,3.2rem)/1.2 var(--hf);background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--steel);font:600 1rem var(--hf)}
+@media(max-width:900px){
+  .steps{grid-template-columns:1fr 1fr}
+  .steps li:not(:nth-child(3n)){border-inline-end:0}
+  .steps li:nth-child(odd){border-inline-end:1px solid var(--line)}
+  .steps li:nth-child(n+3){border-top:1px solid var(--line)}
+  .stats{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .steps{grid-template-columns:1fr}
+  .steps li:nth-child(odd){border-inline-end:0}
+  .steps li+li{border-top:1px solid var(--line)}
+}
+
+/* contact form */
+.contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+.panel{padding:34px 30px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01))}
+.panel h3{font-size:1.2rem;font-weight:800;margin-bottom:20px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font:600 .95rem var(--hf);color:var(--steel)}
+input,select,textarea{width:100%;padding:12px 14px;background:#0c0c0f;border:1px solid var(--line2);border-radius:4px;transition:border-color .2s,box-shadow .2s}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(0% + 20px) 50%,calc(0% + 14px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-inline-start:38px}
+select option{background:#141418;color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+input.bad{border-color:#e0675f}
+textarea{resize:vertical;min-height:96px}
+.err{min-height:1.4em;color:#ff938c;font-size:.92rem;margin-top:12px}
+.form-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.form-actions .btn{flex:1 1 200px}
+.preview{width:100%;min-height:250px;font:500 .95rem/1.8 var(--bf);color:var(--steel);background:#0c0c0f;white-space:pre-wrap}
+.status{min-height:1.5em;margin-top:12px;color:var(--gold2);font-size:.95rem}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr}}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:#09090b;padding:64px 0 30px}
+.f-grid{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:40px}
+.f-brand img{width:210px;height:auto;border:1px solid var(--line);border-radius:4px;margin-bottom:16px}
+.f-brand .fallback{display:none;font:900 2rem var(--hf);background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.f-brand.nologo img{display:none}
+.f-brand.nologo .fallback{display:block}
+.f-brand p{color:var(--muted);font-size:.96rem;max-width:36ch}
+footer h4{font-size:1.05rem;font-weight:800;color:var(--gold2);margin-bottom:14px}
+.f-links{display:grid;gap:8px}
+.f-links a{color:var(--steel);transition:color .2s}
+.f-links a:hover{color:var(--gold2)}
+.f-contact li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line2);font-size:.96rem}
+.f-contact li span{color:var(--steel)}
+.f-contact a{direction:ltr;unicode-bidi:isolate;font:600 .98rem var(--hf);color:var(--text)}
+.f-contact a:hover{color:var(--gold2)}
+.f-contact .wa-link{display:inline-flex;align-items:center;gap:6px;color:var(--gold2);font-size:.9rem;direction:rtl}
+.copy{margin-top:46px;padding-top:22px;border-top:1px solid var(--line2);text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:900px){.f-grid{grid-template-columns:1fr;gap:34px}}
+
+/* floating whatsapp */
+.wa-float{position:fixed;left:18px;bottom:18px;z-index:55;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.55),0 0 0 4px rgba(37,211,102,.18);transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float .ic{width:30px;height:30px;stroke-width:1.9}
+
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+html.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  .hero-path path{animation:none!important;stroke-dashoffset:0!important}
+  .work{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- أيقونات -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.1-.4-.4-2.1z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="12" r="4"/><path d="M11.5 12H21M18 12v3.5M21 12v2.5"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-boxes" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4V11M21 7v10l-9 4"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c0 3 3.5 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></symbol>
+</svg>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="مسار للتشطيبات والديكور — الرئيسية">
+      <span class="brand-mark"><img src="./logo.png" alt="شعار مسار للتشطيبات والديكور" onerror="this.parentNode.classList.add('nologo')"><b>م</b></span>
+      <span class="brand-text"><strong>مسار</strong><small>للتشطيبات والديكور</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">عن المكتب</a>
+      <a href="#services">الخدمات</a>
+      <a href="#packages">الباقات</a>
+      <a href="#showcase">الأعمال</a>
+      <a href="#process">مراحل العمل</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn btn-gold btn-sm head-cta" href="#contact">احجز معاينة</a>
+    <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<!-- 1) Hero -->
+<section class="hero" id="home">
+  <svg class="hero-path" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a7b1c" stop-opacity="0"/><stop offset=".35" stop-color="#d4af37"/><stop offset="1" stop-color="#f3d27a"/></linearGradient></defs>
+    <path class="p1" d="M-20 600 C 260 680, 420 300, 760 350 S 1160 130, 1240 70"/>
+    <path class="p2" d="M-20 630 C 270 710, 440 330, 780 380 S 1170 170, 1240 110"/>
+  </svg>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1 class="reveal">نسلّمك وحدتك على المفتاح، في الموعد المتفق عليه</h1>
+        <div class="slogan reveal" style="--d:.1s"><span>حوّل أفكارك إلى واقع أجمل</span></div>
+        <p class="lead reveal" style="--d:.2s">مكتب مسار للتشطيبات والديكور يتولى مشروعك من المعاينة حتى التسليم: مقايسة واضحة، إشراف هندسي مباشر، وخامات معتمدة تنفّذ بدقة وانضباط.</p>
+        <div class="actions reveal" style="--d:.3s">
+          <a class="btn btn-gold" href="https://wa.me/201210455283" data-wa="201210455283" data-msg="السلام عليكم، أرغب في حجز معاينة مع مكتب مسار للتشطيبات والديكور." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>احجز معاينة عبر واتساب</a>
+          <a class="btn btn-ghost" href="#services">تصفح خدماتنا</a>
+        </div>
+      </div>
+      <figure class="logo-plate tick reveal" style="--d:.2s">
+        <img src="./logo.png" alt="شعار مسار للتشطيبات والديكور — حوّل أفكارك إلى واقع أجمل" onerror="this.closest('.logo-plate').style.display='none'">
+      </figure>
+    </div>
+    <ul class="values reveal" aria-label="قيمنا">
+      <li><svg class="ic"><use href="#i-tools"/></svg>تنفيذ احترافي</li>
+      <li><svg class="ic"><use href="#i-home"/></svg>تصميم عصري</li>
+      <li><svg class="ic"><use href="#i-shield"/></svg>جودة عالية</li>
+      <li><svg class="ic"><use href="#i-clock"/></svg>التزام بالمواعيد</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 2) عن المكتب -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy reveal">
+      <div class="sec-head" style="margin-bottom:24px">
+        <h2>مكتب هندسي يعمل بالأرقام والمواعيد</h2>
+        <div class="dim"></div>
+      </div>
+      <p class="lead">في مسار نؤمن أن التشطيب الجيد يبدأ بوضوح: مقايسة مكتوبة بندًا بندًا، ومواصفات خامات معروفة قبل بدء العمل، ومهندس مسؤول يتابع التنفيذ في الموقع.</p>
+      <p class="lead">لا مفاجآت في التكلفة ولا غموض في الجدول الزمني؛ نعمل على أن تعرف في كل مرحلة أين وصل مشروعك وما الخطوة التالية.</p>
+    </div>
+    <ul class="trust reveal" style="--d:.1s">
+      <li><svg class="ic"><use href="#i-ruler"/></svg><div><h3>شفافية في المقايسات</h3><p>بنود وكميات وأسعار واضحة ومكتوبة قبل أي تنفيذ.</p></div></li>
+      <li><svg class="ic"><use href="#i-eye"/></svg><div><h3>إشراف هندسي مباشر</h3><p>مهندس مسؤول يتابع الموقع ويراجع كل مرحلة قبل الانتقال لما بعدها.</p></div></li>
+      <li><svg class="ic"><use href="#i-boxes"/></svg><div><h3>خامات معتمدة</h3><p>توريد من مصادر موثوقة بمواصفات متفق عليها مسبقًا.</p></div></li>
+      <li><svg class="ic"><use href="#i-clock"/></svg><div><h3>تسليم في الموعد</h3><p>جدول زمني معلن نلتزم به ونتابعه معك أولًا بأول.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- مجلس الإدارة -->
+<section class="board" id="board">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>الشركاء المؤسسون ورؤساء مجلس الإدارة</h2>
+      <div class="dim"></div>
+      <p class="lead">ثلاثة شركاء مؤسسين بنفس المسؤولية عن كل مشروع، وتصلهم مباشرة دون وسطاء.</p>
+    </div>
+    <div class="board-grid">
+      <article class="member tick reveal">
+        <div class="mono" aria-hidden="true">ح</div>
+        <h3>م. حسيني رؤوف</h3>
+        <span class="role">شريك مؤسس ورئيس مجلس الإدارة</span>
+        <div class="num">0100 394 8291</div>
+        <div class="row">
+          <a class="btn btn-ghost" href="tel:+201003948291"><svg class="ic"><use href="#i-phone"/></svg>اتصال</a>
+          <a class="btn btn-gold" href="https://wa.me/201003948291" data-wa="201003948291" data-msg="السلام عليكم م. حسيني، أتواصل مع حضرتك بخصوص خدمات مكتب مسار للتشطيبات والديكور." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>واتساب</a>
+        </div>
+      </article>
+      <article class="member tick reveal" style="--d:.1s">
+        <div class="mono" aria-hidden="true">م</div>
+        <h3>د. مصطفى منصور</h3>
+        <span class="role">شريك مؤسس ورئيس مجلس الإدارة</span>
+        <div class="num">0111 434 3405</div>
+        <div class="row">
+          <a class="btn btn-ghost" href="tel:+201114343405"><svg class="ic"><use href="#i-phone"/></svg>اتصال</a>
+          <a class="btn btn-gold" href="https://wa.me/201114343405" data-wa="201114343405" data-msg="السلام عليكم د. مصطفى، أتواصل مع حضرتك بخصوص خدمات مكتب مسار للتشطيبات والديكور." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>واتساب</a>
+        </div>
+      </article>
+      <article class="member tick reveal" style="--d:.2s">
+        <div class="mono" aria-hidden="true">ع</div>
+        <h3>م. عمر نادي</h3>
+        <span class="role">شريك مؤسس ورئيس مجلس الإدارة</span>
+        <div class="num">0121 045 5283</div>
+        <div class="row">
+          <a class="btn btn-ghost" href="tel:+201210455283"><svg class="ic"><use href="#i-phone"/></svg>اتصال</a>
+          <a class="btn btn-gold" href="https://wa.me/201210455283" data-wa="201210455283" data-msg="السلام عليكم م. عمر، أتواصل مع حضرتك بخصوص خدمات مكتب مسار للتشطيبات والديكور." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>واتساب</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3) الخدمات والباقات -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>خدماتنا</h2>
+      <div class="dim"></div>
+      <p class="lead">كل ما تحتاجه وحدتك من الفكرة الأولى حتى استلام المفتاح، تحت إدارة واحدة.</p>
+    </div>
+    <div class="svc-grid reveal">
+      <div class="svc"><svg class="ic"><use href="#i-key"/></svg><div><h3>تشطيب شقق وفيلات على المفتاح</h3><p>ننفذ كامل الأعمال من العظم حتى التسليم النهائي، وتستلم وحدتك جاهزة للسكن.</p></div></div>
+      <div class="svc"><svg class="ic"><use href="#i-cube"/></svg><div><h3>تصميم داخلي وديكور 3D</h3><p>تصور ثلاثي الأبعاد للمساحات والألوان والإضاءة قبل التنفيذ، فترى النتيجة قبل أن تبدأ.</p></div></div>
+      <div class="svc"><svg class="ic"><use href="#i-bolt"/></svg><div><h3>كهرباء وسباكة وجبس بورد</h3><p>تأسيس وتشطيب الكهرباء والسباكة وأسقف وحوائط الجبس بورد بتنفيذ دقيق ومعايير سلامة واضحة.</p></div></div>
+      <div class="svc"><svg class="ic"><use href="#i-boxes"/></svg><div><h3>إدارة وتوريد الخامات</h3><p>نختار الخامات معك، نوردها ونراجع جودتها في الموقع، فتوفر وقتك وتضمن المواصفات.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>باقات التشطيب</h2>
+      <div class="dim"></div>
+      <p class="lead">اختر المستوى الأقرب لاحتياجك، ثم نحدد السعر بعد معاينة وحدتك وحساب مقايسة دقيقة.</p>
+    </div>
+    <div class="pk-grid">
+      <article class="pk tick reveal">
+        <h3>الباقة الاقتصادية</h3>
+        <div class="sub">عملية</div>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>مقايسة تفصيلية مكتوبة</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>خامات معتمدة بجودة جيدة</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>كهرباء وسباكة ومحارة ودهانات</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>إشراف هندسي دوري</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>جدول زمني واضح للتسليم</li>
+        </ul>
+        <button class="btn btn-ghost" type="button" data-pkg="الباقة الاقتصادية (عملية)">اطلب عرض سعر</button>
+      </article>
+      <article class="pk hot tick reveal" style="--d:.1s">
+        <span class="flag">الأكثر توازنًا</span>
+        <h3>الباقة المتكاملة</h3>
+        <div class="sub">حديثة</div>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>كل مميزات الباقة الاقتصادية</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>تصميم داخلي مع مخططات تنفيذية</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>جبس بورد وإضاءة مخفية</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>اختيار الخامات بمشاركة المصمم</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>متابعة يومية من المهندس</li>
+        </ul>
+        <button class="btn btn-gold" type="button" data-pkg="الباقة المتكاملة (حديثة)">اطلب عرض سعر</button>
+      </article>
+      <article class="pk tick reveal" style="--d:.2s">
+        <h3>الباقة الفاخرة</h3>
+        <div class="sub">VIP</div>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>كل مميزات الباقة المتكاملة</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>تصور 3D كامل قبل التنفيذ</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>خامات فاخرة وتفاصيل ديكور خاصة</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>إشراف هندسي مكثف في الموقع</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>أولوية في الجدول الزمني والتسليم</li>
+        </ul>
+        <button class="btn btn-ghost" type="button" data-pkg="الباقة الفاخرة (VIP)">اطلب عرض سعر</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4) معرض الأعمال -->
+<section id="showcase">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>معرض أعمال ونماذج</h2>
+      <div class="dim"></div>
+      <p class="lead">نماذج من أنماط التشطيب والديكور التي ننفذها، مصنفة حسب نوع المساحة.</p>
+    </div>
+    <div class="tabs reveal" role="tablist" aria-label="تصنيف الأعمال" id="tabs">
+      <button class="tab" role="tab" aria-selected="true" data-filter="all" type="button">الكل</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="reception" type="button">ريسبشن وصالات</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="bedroom" type="button">غرف نوم</button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="kitchen-bath" type="button">مطابخ وحمامات</button>
+    </div>
+    <div class="gal" id="gallery" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 5) مراحل العمل والضمان -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>لماذا يثق بنا العملاء؟</h2>
+      <div class="dim"></div>
+      <p class="lead">لأن كل مشروع يمر بنفس المراحل المنضبطة، وأنت على علم بها خطوة بخطوة.</p>
+    </div>
+    <ol class="steps reveal">
+      <li><div class="n">1</div><h3>المعاينة</h3><p>زيارة الوحدة، وأخذ المقاسات، والاستماع لمتطلباتك وميزانيتك.</p></li>
+      <li><div class="n">2</div><h3>المقايسة</h3><p>حصر البنود والكميات وتسعيرها في مقايسة مكتوبة وواضحة.</p></li>
+      <li><div class="n">3</div><h3>التصميم والاعتماد</h3><p>مخططات وتصور للمساحات، ثم اعتماد الخامات والألوان معك.</p></li>
+      <li><div class="n">4</div><h3>التوريد</h3><p>توريد الخامات المعتمدة ومراجعتها قبل استخدامها في الموقع.</p></li>
+      <li><div class="n">5</div><h3>التنفيذ والإشراف</h3><p>تنفيذ على مراحل مع متابعة هندسية وتقارير تطلعك على التقدم.</p></li>
+      <li><div class="n">6</div><h3>التسليم والضمان</h3><p>مراجعة نهائية معك، ثم تسليم الوحدة مع ضمان على جودة التنفيذ.</p></li>
+    </ol>
+    <div class="stats reveal">
+      <div class="stat"><b data-count="98" data-suffix="%">0</b><span>نسبة الالتزام بالمواعيد</span></div>
+      <div class="stat"><b data-count="7" data-suffix=" / 7">0</b><span>متابعة يومية أيام الأسبوع</span></div>
+      <div class="stat"><b data-count="12" data-suffix=" شهر">0</b><span>ضمان جودة التنفيذ</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6) النموذج -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>احجز معاينة لوحدتك</h2>
+      <div class="dim"></div>
+      <p class="lead">املأ البيانات وسنفتح لك رسالة واتساب جاهزة ومرتبة، أو انسخ الرسالة وأرسلها كما تحب.</p>
+    </div>
+    <div class="contact-grid">
+      <form class="panel tick reveal" id="leadForm" novalidate>
+        <h3>بيانات الطلب</h3>
+        <div class="fields">
+          <div class="field"><label for="fName">الاسم</label><input id="fName" name="name" type="text" autocomplete="name" placeholder="اسمك الكريم" required></div>
+          <div class="field"><label for="fPhone">رقم الهاتف</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr" style="text-align:right" required></div>
+          <div class="field"><label for="fUnit">نوع الوحدة</label>
+            <select id="fUnit" name="unit"><option>شقة</option><option>فيلا</option><option>دوبلكس</option><option>محل / مكتب</option><option>أخرى</option></select></div>
+          <div class="field"><label for="fArea">المساحة التقريبية (م²)</label><input id="fArea" name="area" type="number" min="1" inputmode="numeric" placeholder="مثال: 120"></div>
+          <div class="field"><label for="fLevel">مستوى التشطيب</label>
+            <select id="fLevel" name="level"><option>الباقة الاقتصادية (عملية)</option><option selected>الباقة المتكاملة (حديثة)</option><option>الباقة الفاخرة (VIP)</option><option>لم أحدد بعد</option></select></div>
+          <div class="field"><label for="fTo">إرسال إلى</label>
+            <select id="fTo" name="to">
+              <option value="201210455283">م. عمر نادي</option>
+              <option value="201003948291">م. حسيني رؤوف</option>
+              <option value="201114343405">د. مصطفى منصور</option>
+            </select></div>
+          <div class="field full"><label for="fNotes">ملاحظات</label><textarea id="fNotes" name="notes" placeholder="أي تفاصيل تحب أن نعرفها: الموقع، الموعد المناسب للمعاينة، أفكارك للتصميم..."></textarea></div>
+        </div>
+        <p class="err" id="formErr" role="alert"></p>
+        <div class="form-actions">
+          <button class="btn btn-gold" type="submit"><svg class="ic"><use href="#i-wa"/></svg>أرسل عبر واتساب</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn"><svg class="ic"><use href="#i-copy"/></svg>انسخ الرسالة</button>
+        </div>
+      </form>
+      <aside class="panel tick reveal" style="--d:.1s">
+        <h3>الرسالة التي ستُرسل</h3>
+        <label class="sr" for="preview">معاينة الرسالة</label>
+        <textarea class="preview" id="preview" readonly></textarea>
+        <p class="status" id="copyStatus" role="status"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 7) الفوتر -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand" id="fBrand">
+        <img src="./logo.png" alt="شعار مسار للتشطيبات والديكور" onerror="this.parentNode.classList.add('nologo')">
+        <div class="fallback">مسار</div>
+        <p>مسار للتشطيبات والديكور — حوّل أفكارك إلى واقع أجمل. تشطيب على المفتاح بإشراف هندسي والتزام بالمواعيد.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <div class="f-links">
+          <a href="#home">الرئيسية</a>
+          <a href="#about">عن المكتب</a>
+          <a href="#board">الشركاء المؤسسون</a>
+          <a href="#services">الخدمات</a>
+          <a href="#packages">الباقات</a>
+          <a href="#showcase">معرض الأعمال</a>
+          <a href="#process">مراحل العمل</a>
+          <a href="#contact">احجز معاينة</a>
+        </div>
+      </div>
+      <div>
+        <h4>تواصل مع القيادة</h4>
+        <ul class="f-contact">
+          <li><span>م. حسيني رؤوف</span><a href="tel:+201003948291">0100 394 8291</a></li>
+          <li><span>د. مصطفى منصور</span><a href="tel:+201114343405">0111 434 3405</a></li>
+          <li><span>م. عمر نادي</span><a href="tel:+201210455283">0121 045 5283</a></li>
+          <li><span>واتساب المكتب</span><a class="wa-link" href="https://wa.me/201210455283" data-wa="201210455283" data-msg="السلام عليكم، أرغب في الاستفسار عن خدمات مكتب مسار للتشطيبات والديكور." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>ابدأ المحادثة</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="year">2026</span> مسار للتشطيبات والديكور. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="https://wa.me/201210455283" data-wa="201210455283" data-msg="السلام عليكم، أرغب في الاستفسار عن خدمات مكتب مسار للتشطيبات والديكور." target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب"><svg class="ic"><use href="#i-wa"/></svg></a>
+
+<script>
+(function(){
+  'use strict';
+  var OFFICE = 'مسار للتشطيبات والديكور';
+  var MAIN_NUMBER = '201210455283';
+
+  function waUrl(number, msg){
+    return 'https://wa.me/' + number + (msg ? '?text=' + encodeURIComponent(msg) : '');
+  }
+
+  /* روابط واتساب برسائل جاهزة */
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href = waUrl(a.getAttribute('data-wa'), a.getAttribute('data-msg'));
+  });
+
+  /* باقات: طلب عرض سعر */
+  document.querySelectorAll('[data-pkg]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var msg = 'السلام عليكم، أرغب في الحصول على عرض سعر لـ ' + b.getAttribute('data-pkg') + ' من مكتب ' + OFFICE + '.';
+      var url = waUrl(MAIN_NUMBER, msg);
+      var w = window.open(url, '_blank', 'noopener');
+      if(!w){ window.location.href = url; }
+    });
+  });
+
+  /* الهيدر */
+  var header = document.getElementById('siteHeader');
+  function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 40); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* قائمة الموبايل */
+  var burger = document.getElementById('burger'), nav = document.getElementById('nav'), scrim = document.getElementById('scrim');
+  function setMenu(open){
+    nav.classList.toggle('open', open);
+    scrim.classList.toggle('show', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'إغلاق القائمة' : 'فتح القائمة');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
+  scrim.addEventListener('click', function(){ setMenu(false); });
+  nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ setMenu(false); } });
+  window.addEventListener('resize', function(){ if(window.innerWidth >= 980){ setMenu(false); } });
+
+  /* تمييز القسم الحالي في القائمة */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function markActive(){
+    var y = window.scrollY + 140, cur = 0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop <= y){ cur = i; } });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === cur); });
+  }
+  window.addEventListener('scroll', markActive, {passive:true}); markActive();
+
+  /* ظهور تدريجي */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* العدادات */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function runCounter(el){
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var suffix = el.getAttribute('data-suffix') || '';
+    if(reduce){ el.textContent = target + suffix; return; }
+    var dur = 1600, start = null;
+    function tick(ts){
+      if(start === null){ start = ts; }
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased) + suffix;
+      if(p < 1){ requestAnimationFrame(tick); }
+    }
+    requestAnimationFrame(tick);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  if('IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCounter(en.target); co.unobserve(en.target); } });
+    }, {threshold:.5});
+    counters.forEach(function(c){ co.observe(c); });
+  } else {
+    counters.forEach(runCounter);
+  }
+
+  /* معرض الأعمال */
+  /* لإضافة صورة جديدة: ضع الصورة بجانب index.html وأضف سطرًا هنا بنفس الشكل */
+  var works = [
+    {cat:'reception', img:'lobby.jpg', title:'مدخل رئيسي بسلم منحني ورخام فاخر', sub:'ريسبشن'},
+    {cat:'reception', img:'living.jpg', title:'ريسبشن بحوائط خشبية وتفاصيل نحاسية', sub:'ريسبشن'},
+    {cat:'reception', img:'dining.jpg', title:'غرفة سفرة بسقف جبس بورد وإضاءة مخفية', sub:'سفرة'},
+    {cat:'bedroom', img:'bedroom.jpg', title:'غرفة نوم رئيسية بخلفية سرير خشبية', sub:'غرف نوم'},
+    {cat:'kitchen-bath', img:'kitchen.jpg', title:'مطبخ أسود مع جزيرة رخامية', sub:'مطابخ'},
+    {cat:'kitchen-bath', img:'bathroom.jpg', title:'حمام رخامي بمرآة مضيئة وبانيو', sub:'حمامات'}
+  ];
+  var gal = document.getElementById('gallery');
+  gal.innerHTML = works.map(function(w){
+    return '<figure class="work" data-cat="' + w.cat + '"><div class="art"><img src="' + w.img + '" alt="' + w.title + '" loading="lazy"></div><figcaption><h3>' + w.title + '</h3><small>' + w.sub + '</small></figcaption></figure>';
+  }).join('');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function applyFilter(f){
+    tabs.forEach(function(t){ t.setAttribute('aria-selected', t.getAttribute('data-filter') === f ? 'true' : 'false'); });
+    gal.querySelectorAll('.work').forEach(function(el){
+      var show = f === 'all' || el.getAttribute('data-cat') === f;
+      el.hidden = !show;
+    });
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ applyFilter(t.getAttribute('data-filter')); });
+    t.addEventListener('keydown', function(e){
+      var d = e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : 0;
+      if(d){ var n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); n.click(); e.preventDefault(); }
+    });
+  });
+
+  /* النموذج */
+  var form = document.getElementById('leadForm');
+  var fName = document.getElementById('fName'), fPhone = document.getElementById('fPhone'), fUnit = document.getElementById('fUnit'),
+      fArea = document.getElementById('fArea'), fLevel = document.getElementById('fLevel'), fTo = document.getElementById('fTo'),
+      fNotes = document.getElementById('fNotes'), preview = document.getElementById('preview'),
+      errBox = document.getElementById('formErr'), copyStatus = document.getElementById('copyStatus');
+
+  function val(el, fallback){ var v = el.value.trim(); return v || fallback; }
+  function buildMessage(){
+    var area = fArea.value.trim();
+    return [
+      'السلام عليكم، مكتب ' + OFFICE,
+      'أرغب في حجز معاينة، وهذه بياناتي:',
+      '',
+      '• الاسم: ' + val(fName, '—'),
+      '• رقم الهاتف: ' + val(fPhone, '—'),
+      '• نوع الوحدة: ' + fUnit.value,
+      '• المساحة التقريبية: ' + (area ? area + ' م²' : '—'),
+      '• مستوى التشطيب: ' + fLevel.value,
+      '• ملاحظات: ' + val(fNotes, 'لا توجد'),
+      '',
+      'بانتظار تواصلكم، شكرًا لكم.'
+    ].join('\n');
+  }
+  function refresh(){ preview.value = buildMessage(); }
+  form.addEventListener('input', function(){ refresh(); errBox.textContent = ''; fName.classList.remove('bad'); fPhone.classList.remove('bad'); });
+  form.addEventListener('change', refresh);
+  refresh();
+
+  function validate(){
+    var digits = fPhone.value.replace(/\D/g, '');
+    var msgs = [];
+    fName.classList.remove('bad'); fPhone.classList.remove('bad');
+    if(fName.value.trim().length < 2){ msgs.push('اكتب اسمك من فضلك.'); fName.classList.add('bad'); }
+    if(digits.length < 8 || digits.length > 15){ msgs.push('اكتب رقم هاتف صحيحًا للتواصل.'); fPhone.classList.add('bad'); }
+    errBox.textContent = msgs.join(' ');
+    if(msgs.length){ (fName.classList.contains('bad') ? fName : fPhone).focus(); }
+    return msgs.length === 0;
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!validate()){ return; }
+    var url = waUrl(fTo.value, buildMessage());
+    var w = window.open(url, '_blank', 'noopener');
+    if(!w){ window.location.href = url; }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(err){ ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = buildMessage();
+    function done(ok){
+      copyStatus.textContent = ok ? 'تم نسخ الرسالة. الصقها في أي محادثة.' : 'تعذر النسخ تلقائيًا، حدد النص في المربع وانسخه يدويًا.';
+      setTimeout(function(){ copyStatus.textContent = ''; }, 4000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  });
+
+  /* السنة */
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
